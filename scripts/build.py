@@ -225,4 +225,7 @@ if os.path.exists(rp):
         block=f"**{total} skills · {len(CERTS)} certifications and programmes · {len(TOOLS)} tool categories · {len(ROLES)} role archetypes**\n\n"+"\n".join(lines)
         t=t[:t.index(a)+len(a)]+"\n"+block+"\n"+t[t.index(b):]
         open(rp,"w",encoding="utf-8").write(t)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import diagrams
+diagrams.build(ROOT, SKILLS, SUBS, len(CERTS), len(TOOLS), read("roles.csv"))
 print("built", {p:len(v) for p,v in SKILLS.items()})
