@@ -1,0 +1,27 @@
+name: Validate and build
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl
+      - name: Validate data
+        run: python scripts/validate.py
+      - name: Build workbook and Markdown
+        run: python scripts/build.py
+      - name: Commit generated files
+        if: github.event_name == 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SKILLS.md README.md dist
+          git diff --cached --quiet || (git commit -m "Rebuild generated files [skip ci]" && git push)

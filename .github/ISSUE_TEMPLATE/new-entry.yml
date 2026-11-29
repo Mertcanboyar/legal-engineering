@@ -1,0 +1,41 @@
+name: Suggest a certification, tool or role
+description: Propose a credential, a tool category or example, or a role archetype
+title: "[Entry] "
+labels: ["new entry"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: What are you suggesting?
+      options:
+        - Certification or programme
+        - Tool or tool category
+        - Role archetype
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider or vendor (if relevant)
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters for legal engineers
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+      description: So a maintainer can verify the details.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: Name or LinkedIn URL. Leave blank to stay anonymous.

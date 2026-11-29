@@ -1,0 +1,55 @@
+name: Suggest a new skill
+description: Propose a skill that is missing from the map
+title: "[Skill] "
+labels: ["new skill"]
+body:
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Pillar
+      options:
+        - Soft & Collaboration
+        - Legal
+        - Technical
+    validations:
+      required: true
+  - type: input
+    id: sub_category
+    attributes:
+      label: Sub-category
+      description: Reuse an existing one if it fits (see SKILLS.md), or propose a new one.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name
+      placeholder: Legal prompt library management
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What it looks like in practice
+      description: One or two sentences on what the person actually does.
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Core
+        - Advanced
+        - Specialist
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      description: A job description, a project, or your own experience. Links welcome.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: Name or LinkedIn URL to show in the contributor column. Leave blank to stay anonymous.

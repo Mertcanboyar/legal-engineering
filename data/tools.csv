@@ -1,0 +1,13 @@
+category,what_it_does,example_tools,related_skills
+Legal AI assistants,"Drafting, review, research and document analysis with generative AI.","Harvey, Legora, CoCounsel, Luminance",AI literacy; prompt engineering; AI evaluation
+General-purpose AI assistants,"Flexible AI for drafting, analysis, coding and custom workflows.","Claude, ChatGPT, Microsoft Copilot, Gemini",Context engineering; AI agents and tool use
+Contract lifecycle management (CLM),"Templates, approvals, negotiation, signature and obligation tracking.","Ironclad, Juro, Agiloft, Icertis, DocuSign CLM",CLM configuration; legal data and metadata design
+Workflow automation,Connects apps and automates multi-step processes without heavy coding.,"Make, Zapier, Power Automate, n8n",No-code / low-code automation; API literacy
+Document automation,Generates first drafts from templates and questionnaires.,"Contract Express, HotDocs, Docassemble, Gavel",Document automation; templates and clause libraries
+No-code legal apps and intake,"Self-service tools, decision trees and request portals.","BRYTER, Josef, Checkbox, Neota",Self-service portals; rules as code; intake and triage design
+Matter and legal operations management,"Tracks matters, spend, outside counsel and workload.","Clio, SimpleLegal, Brightflag, Xakia",Legal operations metrics; client intake and matter management
+Document and knowledge management,"Stores, versions and searches legal documents and know-how.","iManage, NetDocuments, SharePoint",Knowledge management; retrieval and knowledge grounding
+E-discovery and document review,"Collects, processes and reviews large document sets.","Relativity, Everlaw, DISCO",Document data extraction; quality assurance
+Privacy and AI governance platforms,"Records of processing, assessments, AI inventories and vendor risk.","OneTrust, TrustArc, Securiti",DPIA; AI governance frameworks; vendor due diligence
+Data and dashboards,Analysis and reporting for legal teams.,"Excel, Google Sheets, Power BI, Looker Studio, SQL",Dashboards and reporting; spreadsheet and SQL fluency
+Developer basics,"Light scripting, versioning and prototyping.","Python, Git / GitHub, VS Code, Postman, Figma",Scripting basics; version control; prototyping and UX basics

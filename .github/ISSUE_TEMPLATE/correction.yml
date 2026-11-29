@@ -1,0 +1,22 @@
+name: Correction or disagreement
+description: Something is wrong, outdated, duplicated or in the wrong place
+title: "[Fix] "
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which entry?
+      description: Skill ID (for example T-07) or the name of the certification, tool or role.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change, and why?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Source (optional)
